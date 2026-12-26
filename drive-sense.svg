@@ -3,7 +3,7 @@
   <path d="M25 58H42L51 39 64 78 77 48 86 58H108" fill="none" stroke="#93a7ed" stroke-width="3" stroke-linejoin="round"/>
   <g font-family="Segoe UI,Arial,sans-serif">
     <text x="135" y="48" fill="#f1f3fa" font-weight="700" font-size="26">Drive-Sense</text>
-    <text x="136" y="78" fill="#c2c9df" font-size="17">Projeto disponível no GitHub</text>
-    <text x="858" y="63" fill="#c4a7e7" font-size="16" letter-spacing="2">PROJETO</text>
+    <text x="136" y="78" fill="#c2c9df" font-size="17">Project available on GitHub</text>
+    <text x="858" y="63" fill="#c4a7e7" font-size="16" letter-spacing="2">PROJECT</text>
   </g>
 </svg>
