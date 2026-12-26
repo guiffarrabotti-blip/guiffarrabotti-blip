@@ -1,21 +1,21 @@
 <div align="center">
 
-<img src="./banner.svg" alt="Guilherme — Portfólio GitHub" width="100%">
+<img src="./banner.svg" alt="Guilherme — GitHub Portfolio" width="100%">
 
 </div>
 
-## Sobre mim
+## About me
 
-Sou o Guilherme. Reúno aqui meus projetos de desenvolvimento de software e os trabalhos que quero apresentar no meu portfólio.
+I'm Guilherme. This portfolio showcases my software development projects and selected work.
 
-## Projeto em destaque
+## Featured project
 
-<a href="https://github.com/guiffarrabotti-blip/Drive-Sense"><img src="./drive-sense.svg" alt="Drive-Sense — abrir repositório" width="100%"></a>
+<a href="https://github.com/guiffarrabotti-blip/Drive-Sense"><img src="./drive-sense.svg" alt="DriveSense — open repository" width="100%"></a>
 
-**[Explorar o Drive-Sense →](https://github.com/guiffarrabotti-blip/Drive-Sense)**
+**[Explore DriveSense →](https://github.com/guiffarrabotti-blip/Drive-Sense)**
 
-Acesse o repositório para conhecer os arquivos do projeto.
+Explore the repository to learn more about the project.
 
 ## GitHub
 
-[Meu perfil](https://github.com/guiffarrabotti-blip) · [Todos os repositórios](https://github.com/guiffarrabotti-blip?tab=repositories)
+[My profile](https://github.com/guiffarrabotti-blip) · [All repositories](https://github.com/guiffarrabotti-blip?tab=repositories)
