@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**guiffarrabotti-blip/guiffarrabotti-blip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="./banner.svg" alt="Guilherme — Portfólio GitHub" width="100%">
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Sobre mim
+
+Sou o Guilherme. Reúno aqui meus projetos de desenvolvimento de software e os trabalhos que quero apresentar no meu portfólio.
+
+## Projeto em destaque
+
+<a href="https://github.com/guiffarrabotti-blip/Drive-Sense"><img src="./drive-sense.svg" alt="Drive-Sense — abrir repositório" width="100%"></a>
+
+**[Explorar o Drive-Sense →](https://github.com/guiffarrabotti-blip/Drive-Sense)**
+
+Acesse o repositório para conhecer os arquivos do projeto.
+
+## GitHub
+
+[Meu perfil](https://github.com/guiffarrabotti-blip) · [Todos os repositórios](https://github.com/guiffarrabotti-blip?tab=repositories)
