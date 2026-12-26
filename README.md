@@ -5,8 +5,7 @@
 </div>
 
 ## About me
-
-I'm Guilherme. This portfolio showcases my software development projects and selected work.
+I’m Guilherme, a Systems Development student with experience in software programming, hardware assembly, and digital fabrication. Seeking my first opportunity in the field.
 
 ## Featured project
 
