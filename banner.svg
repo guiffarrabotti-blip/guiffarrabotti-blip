@@ -1,0 +1,22 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101c2a"/><stop offset="1" stop-color="#123b46"/></linearGradient>
+    <linearGradient id="line"><stop stop-color="#35d6c4"/><stop offset="1" stop-color="#ffc36b"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#9ad8d4" stroke-opacity=".12"/></pattern>
+  </defs>
+  <rect width="1000" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1000" height="300" rx="18" fill="url(#grid)"/>
+  <g fill="none" stroke="#51cfbf" stroke-opacity=".20">
+    <circle cx="835" cy="145" r="108"/><circle cx="835" cy="145" r="82"/><circle cx="835" cy="145" r="55"/>
+    <path d="M705 145H965M835 15V275M755 65L915 225M755 225L915 65"/>
+  </g>
+  <path d="M690 182L725 182 749 146 777 195 811 108 838 158 871 129 902 169 937 119 970 119" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="811" cy="108" r="6" fill="#ffc36b"/>
+  <path d="M48 54H105" stroke="#35d6c4" stroke-width="4" stroke-linecap="round"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="48" y="89" fill="#69dbcd" font-size="15" letter-spacing="4">PORTFÓLIO / GITHUB</text>
+    <text x="46" y="165" fill="#f1f7f8" font-size="66" font-weight="700">Guilherme</text>
+    <text x="49" y="207" fill="#b9d0d4" font-size="23">Projetos e desenvolvimento de software</text>
+  </g>
+  <path d="M49 253H610" stroke="url(#line)" stroke-width="2" opacity=".8"/>
+</svg>
