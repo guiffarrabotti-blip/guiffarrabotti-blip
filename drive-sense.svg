@@ -1,9 +1,9 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="112" viewBox="0 0 1000 112">
-  <rect x="1" y="1" width="998" height="110" rx="12" fill="#142d38" stroke="#2d5960"/>
-  <path d="M25 58H42L51 39 64 78 77 48 86 58H108" fill="none" stroke="#35d6c4" stroke-width="3" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="112" viewBox="0 0 1000 112">
+  <rect x="1" y="1" width="998" height="110" rx="12" fill="#20293a" stroke="#414d68"/>
+  <path d="M25 58H42L51 39 64 78 77 48 86 58H108" fill="none" stroke="#93a7ed" stroke-width="3" stroke-linejoin="round"/>
   <g font-family="Segoe UI,Arial,sans-serif">
-    <text x="135" y="48" fill="#eff8f7" font-weight="700" font-size="26">Drive-Sense</text>
-    <text x="136" y="78" fill="#a9c9cb" font-size="17">Projeto disponível no GitHub</text>
-    <text x="858" y="63" fill="#ffc36b" font-size="16" letter-spacing="2">PROJETO</text>
+    <text x="135" y="48" fill="#f1f3fa" font-weight="700" font-size="26">Drive-Sense</text>
+    <text x="136" y="78" fill="#c2c9df" font-size="17">Projeto disponível no GitHub</text>
+    <text x="858" y="63" fill="#c4a7e7" font-size="16" letter-spacing="2">PROJETO</text>
   </g>
 </svg>
