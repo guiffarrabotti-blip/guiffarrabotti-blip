@@ -14,9 +14,9 @@
   <circle cx="811" cy="108" r="6" fill="#c4a7e7"/>
   <path d="M48 54H105" stroke="#93a7ed" stroke-width="4" stroke-linecap="round"/>
   <g font-family="Segoe UI,Arial,sans-serif">
-    <text x="48" y="89" fill="#aabaf1" font-size="15" letter-spacing="4">PORTFÓLIO / GITHUB</text>
+    <text x="48" y="89" fill="#aabaf1" font-size="15" letter-spacing="4">PORTFOLIO / GITHUB</text>
     <text x="46" y="165" fill="#f1f3fa" font-size="66" font-weight="700">Guilherme</text>
-    <text x="49" y="207" fill="#c2c9df" font-size="23">Projetos e desenvolvimento de software</text>
+    <text x="49" y="207" fill="#c2c9df" font-size="23">Software development and projects</text>
   </g>
   <path d="M49 253H610" stroke="url(#line)" stroke-width="2" opacity=".8"/>
 </svg>
